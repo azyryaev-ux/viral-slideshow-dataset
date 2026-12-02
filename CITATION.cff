@@ -6,6 +6,7 @@ authors:
   - name: "Slidemill"
     website: "https://slidemill.co"
 version: 1.0.0
+doi: 10.5281/zenodo.24762753
 date-released: 2026-12-02
 url: "https://slidemill.co/research"
 license: CC-BY-4.0

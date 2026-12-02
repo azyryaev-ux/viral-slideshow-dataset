@@ -4,6 +4,8 @@ A small, hand-reviewed dataset of 253 photo slideshows (233 TikTok, 20 Instagram
 
 Version 1.0.0, 2 December 2026. Maintained by [Slidemill](https://slidemill.co).
 
+Archived on Zenodo: [doi.org/10.5281/zenodo.24762753](https://doi.org/10.5281/zenodo.24762753).
+
 ## What's in it
 
 One file, [`slideshows.csv`](slideshows.csv), one row per post.
