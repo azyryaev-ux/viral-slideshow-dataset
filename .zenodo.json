@@ -1,0 +1,14 @@
+{
+  "title": "Viral slideshow dataset: 253 TikTok and Instagram photo posts that outperformed their accounts",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-02",
+  "creators": [{ "name": "Slidemill" }],
+  "description": "<p>A hand-reviewed dataset of 253 photo slideshows (233 TikTok, 20 Instagram carousels) across 30 niches, recorded between 20 October and 2 December 2026. Each row gives the platform, niche, slide-design format, number of slides, first-slide word count, month posted, and the public counts on the recorded date (views, likes, comments, saves, shares, account followers), plus the post's likes relative to the account's usual.</p><p>Posts were selected for doing unusually well (TikTok rows have at least 300,000 views), so this is not a random sample and cannot show that a feature causes views. The file contains no account names, post links or slide text; credited examples are at https://slidemill.co/examples. It is the sample behind the data studies at https://slidemill.co/research.</p>",
+  "license": "cc-by-4.0",
+  "keywords": ["TikTok", "Instagram", "social media", "slideshow", "carousel", "short-form content", "engagement", "content analysis"],
+  "language": "eng",
+  "related_identifiers": [
+    { "identifier": "https://slidemill.co/research", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}

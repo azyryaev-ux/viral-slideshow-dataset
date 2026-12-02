@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Viral slideshow dataset: 253 TikTok and Instagram photo posts that outperformed their accounts"
+type: dataset
+authors:
+  - name: "Slidemill"
+    website: "https://slidemill.co"
+version: 1.0.0
+date-released: 2026-12-02
+url: "https://slidemill.co/research"
+license: CC-BY-4.0
+keywords: [TikTok, Instagram, slideshow, carousel, engagement]

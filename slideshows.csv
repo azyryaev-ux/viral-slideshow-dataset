@@ -1,0 +1,254 @@
+row_id,platform,niche,format,slides,hook_words,hook_has_number,posted_month,recorded,views,likes,comments,saves,shares,followers,likes_vs_usual,tags,niche_page
+1,tiktok,Mental health,Infographic,5,10,1,2022-10,2026-10-20,478800,53700,371,11825,408,45100,1.7,Checklist; Numbered,https://slidemill.co/examples/mental-health
+2,tiktok,Pets,Infographic,5,3,0,2023-08,2026-12-02,3500000,336800,2019,77970,93200,149500,66.6,Warning; Brand account,https://slidemill.co/examples/pets
+3,tiktok,Money,Screenshot story,4,10,1,2023-10,2026-10-20,2100000,273300,884,155072,10900,92000,20.5,Q and A; Screenshots,https://slidemill.co/examples/money
+4,tiktok,Outdoors,Bold captions,6,7,0,2023-10,2026-12-02,1100000,131700,792,48273,5022,66900,16.6,Beginner guide,https://slidemill.co/examples/outdoors
+5,tiktok,Faith,Story in photos,10,11,0,2024-01,2026-12-02,12800000,2000000,7443,267490,29400,99000,166.8,Bible characters; Encouragement,https://slidemill.co/examples/faith
+6,instagram,Business and marketing,Text on plain,7,6,0,2024-02,2026-10-20,,12142,374,,,,,Examples; Before and after,https://slidemill.co/examples/business-and-marketing
+7,tiktok,Home and garden,Bold captions,9,7,0,2024-02,2026-12-02,763400,71100,321,24383,1125,42000,158.5,Savings; Gardening,https://slidemill.co/examples/home-and-garden
+8,tiktok,Cars,Story in photos,4,12,0,2024-04,2026-12-02,362000,3821,115,1733,595,710,34.9,Before and after; DIY,https://slidemill.co/examples/cars
+9,tiktok,Pets,Bold captions,8,14,1,2024-07,2026-12-02,5300000,666700,14200,22663,59000,5982,169.6,Humour; Twist,https://slidemill.co/examples/pets
+10,tiktok,Food and nutrition,One item per slide,8,10,1,2024-08,2026-10-20,42200000,1800000,5021,1152253,293300,5900000,17.6,Recipes; Macros,https://slidemill.co/examples/food-and-nutrition
+11,tiktok,Pets,Infographic,4,12,0,2024-08,2026-12-02,7300000,289100,1000,33234,66200,76600,76.4,Brand account; Explainer,https://slidemill.co/examples/pets
+12,tiktok,Pets,Infographic,6,5,0,2024-08,2026-12-02,5300000,233100,1172,33746,57600,76600,61.6,Brand account; Signs,https://slidemill.co/examples/pets
+13,tiktok,Pets,Infographic,8,9,0,2024-08,2026-12-02,3400000,72100,1159,10514,8591,3638,125.5,Numbered; By breed,https://slidemill.co/examples/pets
+14,tiktok,Skincare and beauty,Bold captions,3,4,0,2024-08,2026-10-20,7000000,692600,3317,78035,18900,277600,12.8,Meme; Short,https://slidemill.co/examples/skincare-and-beauty
+15,tiktok,Sleep,Text on plain,7,13,0,2024-08,2026-12-02,3700000,83800,2194,26779,6660,6005,15.8,Steps; Technique,https://slidemill.co/examples/sleep
+16,tiktok,Apps and tech,Photo grid,8,6,0,2024-09,2026-10-20,5000000,408600,1076,328721,22300,29800,161.1,Master list; Seasonal,https://slidemill.co/examples/apps-and-tech
+17,tiktok,Parenting,Story in photos,10,6,0,2024-09,2026-12-02,6600000,842200,3984,121166,133400,157500,242.7,Hack; Personal,https://slidemill.co/examples/parenting
+18,tiktok,Sleep,Bold captions,7,11,1,2024-09,2026-12-02,884300,49400,87,14707,1213,230800,9.4,Numbered; Habits,https://slidemill.co/examples/sleep
+19,tiktok,Faith,Text on plain,3,6,0,2024-11,2026-12-02,1900000,385200,750,42450,110400,1417,65.4,Scripture; Short,https://slidemill.co/examples/faith
+20,tiktok,Money,Story in photos,5,9,1,2024-11,2026-10-20,768900,25700,165,8462,426,166800,5.4,Budget breakdown; Real numbers,https://slidemill.co/examples/money
+21,tiktok,Mental health,Infographic,7,4,0,2024-12,2026-10-20,8200000,879500,3578,152581,25600,317500,46.6,Relatable signs; Product at end,https://slidemill.co/examples/mental-health
+22,tiktok,Self-improvement,Story in photos,5,9,0,2024-12,2026-10-20,6300000,714900,956,326109,25700,63400,135.3,Checklist; Save bait,https://slidemill.co/examples/self-improvement
+23,tiktok,Apps and tech,Infographic,6,10,0,2025-01,2026-11-30,856500,52700,87,18854,1628,3803,54.9,Tips; Screenshots; One per slide,https://slidemill.co/examples/apps-and-tech
+24,tiktok,Career,Bold captions,3,10,0,2025-01,2026-11-30,672200,36700,186,30922,3215,78600,22.1,Scripts; Short; Save bait,https://slidemill.co/examples/career
+25,tiktok,Fashion,Photo grid,8,6,0,2025-01,2026-12-02,20700000,2400000,2542,1020946,176000,170500,60.8,Brand account; Color palette,https://slidemill.co/examples/fashion
+26,tiktok,Food and nutrition,Photo grid,8,2,0,2025-01,2026-10-20,19300000,2200000,4417,887443,99100,57100,18.8,Labelled photos; Lifestyle,https://slidemill.co/examples/food-and-nutrition
+27,tiktok,Food and nutrition,One item per slide,7,11,0,2025-01,2026-10-20,15800000,1800000,4465,671477,88500,170400,35,POV; Macros,https://slidemill.co/examples/food-and-nutrition
+28,tiktok,Investing,Story in photos,5,3,0,2025-01,2026-12-01,1200000,61400,212,29616,2390,55200,32.8,Explainer; Levels; Follow ask,https://slidemill.co/examples/investing
+29,tiktok,Mental health,Story in photos,3,11,0,2025-01,2026-11-30,13700000,1800000,88600,216652,39700,808100,14,Product in shot; Short; Q and A,https://slidemill.co/examples/mental-health
+30,tiktok,Productivity,Screenshot story,5,8,0,2025-01,2026-12-01,573300,76300,48,38993,1033,19000,15.3,Apps; One per slide; Personal pick,https://slidemill.co/examples/productivity
+31,tiktok,Self-improvement,Text on plain,9,11,1,2025-01,2026-12-01,366300,46900,118,24175,3932,10700,167.1,Numbered; Habits; Deadline hook,https://slidemill.co/examples/self-improvement
+32,tiktok,Skincare and beauty,One item per slide,8,9,0,2025-01,2026-11-30,6900000,447500,1457,294481,19300,96000,21.2,Products; Ranked list; Personal pick,https://slidemill.co/examples/skincare-and-beauty
+33,tiktok,Study,Bold captions,4,10,0,2025-01,2026-10-20,3100000,448600,996,203192,11500,156300,22.2,Problem and fix; App plug,https://slidemill.co/examples/study
+34,tiktok,Travel,Story in photos,7,10,0,2025-01,2026-11-30,2000000,247900,451,148112,30100,3070,37.8,Places; Itinerary; Save bait,https://slidemill.co/examples/travel
+35,tiktok,AI tools,Text on plain,5,11,0,2025-02,2026-11-30,2300000,131100,545,121186,13700,27600,85,Scripts; Save bait; Problem and fix,https://slidemill.co/examples/ai-tools
+36,tiktok,Books,One item per slide,6,8,0,2025-02,2026-11-30,6300000,698700,1496,485543,37500,9108,949.8,Products; Minimal text; Niche ideas,https://slidemill.co/examples/books
+37,tiktok,Food and nutrition,Story in photos,9,5,0,2025-02,2026-11-30,9600000,772900,1707,385296,37100,18600,30.1,Labelled photos; Recipes; Aesthetic,https://slidemill.co/examples/food-and-nutrition
+38,tiktok,Mental health,Bold captions,7,7,1,2025-02,2026-11-30,636600,67300,326,20965,6013,60200,51.8,Numbered; Minimal text; Problem and fix,https://slidemill.co/examples/mental-health
+39,tiktok,Books,One item per slide,4,8,0,2025-03,2026-11-30,317100,42600,179,30058,2320,3606,67.6,Products; Personal pick; Short,https://slidemill.co/examples/books
+40,tiktok,Faith,Bold captions,6,8,1,2025-03,2026-12-02,1100000,171700,1714,35003,5525,65200,11.8,Numbered; Habits,https://slidemill.co/examples/faith
+41,tiktok,Fashion,One item per slide,8,4,0,2025-03,2026-12-02,21700000,3000000,17400,452203,52500,53200,41.5,By country,https://slidemill.co/examples/fashion
+42,tiktok,Fashion,Photo grid,6,2,0,2025-03,2026-12-02,2500000,314400,245,84643,7338,4612,13.9,Series; Numbered,https://slidemill.co/examples/fashion
+43,tiktok,Food and nutrition,One item per slide,6,5,0,2025-03,2026-10-20,15500000,2000000,3313,809854,121900,122100,60.4,Recipes; Colourful,https://slidemill.co/examples/food-and-nutrition
+44,tiktok,Language learning,Story in photos,6,8,0,2025-03,2026-12-01,837300,108300,421,63405,3674,1649,18.9,Steps; Numbered; Personal,https://slidemill.co/examples/language-learning
+45,tiktok,Language learning,Screenshot story,6,8,1,2025-03,2026-12-01,500700,42700,164,39175,3426,18800,17.3,Brand account; Screenshots; One per slide,https://slidemill.co/examples/language-learning
+46,tiktok,Self-improvement,Story in photos,7,10,1,2025-03,2026-10-20,2200000,336600,529,120646,8301,23800,61.1,Habits; Series,https://slidemill.co/examples/self-improvement
+47,instagram,Study,Screenshot story,8,6,1,2025-03,2026-10-20,,182347,3169,,,,,Authority hook; Product at end,https://slidemill.co/examples/study
+48,tiktok,AI tools,Infographic,8,9,1,2025-04,2026-11-30,415600,14400,154,16830,1869,7293,29.3,Numbered; Screenshots; Link in bio,https://slidemill.co/examples/ai-tools
+49,tiktok,Career,Bold captions,10,11,0,2025-04,2026-11-30,729300,44600,0,52473,6538,19800,31.7,Q and A; Scripts; Save bait,https://slidemill.co/examples/career
+50,tiktok,Health,Infographic,3,9,0,2025-04,2026-12-01,1500000,175400,295,98258,9136,1896,19.8,Comparison; Short; Designed,https://slidemill.co/examples/health
+51,tiktok,Investing,Story in photos,5,9,0,2025-04,2026-12-01,2200000,93700,861,33167,5558,55200,50.1,Explainer; Levels; Newsletter,https://slidemill.co/examples/investing
+52,tiktok,Productivity,Story in photos,7,8,0,2025-04,2026-12-01,397100,40500,141,24868,2027,8885,29.6,Steps; Product in shot; Brand account,https://slidemill.co/examples/productivity
+53,tiktok,Business and marketing,Story in photos,7,11,0,2025-05,2026-10-20,2000000,332400,774,185270,22400,16000,12.4,Lessons; Aesthetic,https://slidemill.co/examples/business-and-marketing
+54,tiktok,Business and marketing,Story in photos,7,13,1,2025-05,2026-10-20,336200,22100,582,3708,1057,42200,6.7,Personal story; Founder,https://slidemill.co/examples/business-and-marketing
+55,tiktok,Career,Screenshot story,3,11,0,2025-05,2026-10-20,2600000,121000,797,12668,21400,310300,17.5,Quote; Short,https://slidemill.co/examples/career
+56,tiktok,Fashion,Photo grid,8,5,1,2025-05,2026-12-02,1600000,170800,266,77806,5769,3773,11.4,Capsule wardrobe; Outfit combos,https://slidemill.co/examples/fashion
+57,tiktok,Food and nutrition,Story in photos,7,7,0,2025-05,2026-11-30,2200000,216400,381,117594,15400,26700,26.9,Recipes; Macros; Minimal text,https://slidemill.co/examples/food-and-nutrition
+58,tiktok,Health,Story in photos,6,8,1,2025-05,2026-12-01,2200000,286300,1341,157152,10800,2029,107,Routine; No text; Save bait,https://slidemill.co/examples/health
+59,tiktok,Investing,Story in photos,6,6,0,2025-05,2026-12-01,4900000,610700,4412,327691,67200,42200,86.6,Analogy; Explainer; Follow ask,https://slidemill.co/examples/investing
+60,tiktok,Parenting,Bold captions,9,15,0,2025-05,2026-12-02,3800000,545800,4596,268932,63600,640400,73.3,Phrases; Personal,https://slidemill.co/examples/parenting
+61,tiktok,Photography and design,Screenshot story,6,6,0,2025-05,2026-12-02,14500000,763200,1994,527086,60700,88700,36.9,Settings,https://slidemill.co/examples/photography-and-design
+62,tiktok,Photography and design,Story in photos,11,8,0,2025-05,2026-12-02,2600000,472000,1550,31474,4799,9283,421.1,Countdown; Personal,https://slidemill.co/examples/photography-and-design
+63,tiktok,Self-improvement,Story in photos,7,13,1,2025-05,2026-10-20,1100000,162400,905,61431,4119,57200,23.1,Numbered; Personal,https://slidemill.co/examples/self-improvement
+64,tiktok,Sports,Bold captions,7,6,1,2025-05,2026-12-02,1400000,139700,400,32103,3239,11600,240.1,Numbered; Tips,https://slidemill.co/examples/sports
+65,tiktok,Books,One item per slide,6,8,0,2025-06,2026-10-20,1500000,164200,505,130902,4165,4494,19.2,One per slide; Strong claim,https://slidemill.co/examples/books
+66,tiktok,Books,One item per slide,9,8,1,2025-06,2026-11-30,1000000,134400,138,67117,2435,24400,51.9,Products; Lessons; One per slide,https://slidemill.co/examples/books
+67,tiktok,Career,Bold captions,11,8,0,2025-06,2026-11-30,3500000,196700,281,182481,24300,24900,99.9,Scripts; Do and don't; App plug,https://slidemill.co/examples/career
+68,tiktok,Skincare and beauty,Story in photos,4,5,0,2025-06,2026-11-30,5700000,530900,1727,170372,14800,55100,65.1,Before and after; Products; Short,https://slidemill.co/examples/skincare-and-beauty
+69,tiktok,Skincare and beauty,Story in photos,9,8,0,2025-06,2026-11-30,2700000,240400,666,122306,3993,7776,18.7,Before and after; Habits; Products,https://slidemill.co/examples/skincare-and-beauty
+70,tiktok,Study,Screenshot story,6,7,0,2025-06,2026-11-30,521800,72100,108,61290,2205,483,44.9,Screenshots; Personal pick; One per slide,https://slidemill.co/examples/study
+71,tiktok,AI tools,Screenshot story,6,7,0,2025-07,2026-11-30,4300000,454700,469,326135,24600,1837,151.6,Ranked list; Screenshots; Personal pick,https://slidemill.co/examples/ai-tools
+72,tiktok,Books,Story in photos,5,13,0,2025-07,2026-11-30,9700000,1300000,1608,353385,28500,12200,339.6,Product in shot; Personal story; Short,https://slidemill.co/examples/books
+73,tiktok,Faith,Bold captions,10,11,0,2025-07,2026-12-02,403700,88800,284,25239,3766,15100,32.9,Advice; Personal,https://slidemill.co/examples/faith
+74,tiktok,Fashion,Photo grid,9,2,0,2025-07,2026-12-02,4500000,492600,479,175714,14100,5779,21.3,Compilation,https://slidemill.co/examples/fashion
+75,tiktok,Fashion,Photo grid,7,3,0,2025-07,2026-12-02,803300,107400,220,8765,2651,15300,12.5,Compilation,https://slidemill.co/examples/fashion
+76,tiktok,Fitness,Story in photos,4,7,0,2025-07,2026-12-01,2500000,449200,702,100261,7042,6504,219.3,Tips; Short; Secret,https://slidemill.co/examples/fitness
+77,tiktok,Health,Infographic,9,12,1,2025-07,2026-12-01,3800000,632600,1129,364815,41400,40300,84.3,Numbered; Habits; Save bait,https://slidemill.co/examples/health
+78,tiktok,Health,Infographic,5,5,0,2025-07,2026-12-01,2400000,140400,254,106205,7951,15700,7.3,Illustrated; Steps; Save bait,https://slidemill.co/examples/health
+79,tiktok,Health,Story in photos,5,9,0,2025-07,2026-12-01,2200000,210800,316,132590,9152,9657,13.4,Recipes; Save bait; Labelled photos,https://slidemill.co/examples/health
+80,tiktok,Health,Bold captions,7,9,0,2025-07,2026-12-01,687000,10200,356,3948,1912,7171,135.1,Steps; Save bait; Audience callout,https://slidemill.co/examples/health
+81,tiktok,Investing,Screenshot story,6,8,1,2025-07,2026-12-01,1300000,96600,1316,62485,5502,5016,171.1,Screenshots; Ranked list; One per slide,https://slidemill.co/examples/investing
+82,tiktok,Language learning,Text on plain,5,8,0,2025-07,2026-12-01,4100000,299200,2596,110130,9252,64600,324.9,Comparison; Short; Phrases,https://slidemill.co/examples/language-learning
+83,tiktok,Money,Bold captions,6,11,1,2025-07,2026-10-20,3200000,305700,4235,99371,31300,20300,113.7,Personal rules; Audience callout,https://slidemill.co/examples/money
+84,tiktok,Music,Infographic,4,10,0,2025-07,2026-12-02,384800,37400,120,26391,1204,11800,62.2,Lessons; Producer,https://slidemill.co/examples/music
+85,tiktok,Music,Infographic,7,10,0,2025-07,2026-12-02,301000,30700,370,23704,1946,4195,27.9,Lessons; Producer,https://slidemill.co/examples/music
+86,tiktok,Productivity,Story in photos,8,15,1,2025-07,2026-12-01,338000,46500,61,26200,1499,1488,111.8,Numbered; Rules; Example and why,https://slidemill.co/examples/productivity
+87,tiktok,Skincare and beauty,Story in photos,8,2,0,2025-07,2026-11-30,7200000,731700,2087,318694,19700,66600,122.1,Products; Routine; Labelled photos,https://slidemill.co/examples/skincare-and-beauty
+88,tiktok,Travel,Story in photos,7,14,1,2025-07,2026-10-20,1800000,201500,532,63691,15000,951,5.4,Personal pick; Photo story,https://slidemill.co/examples/travel
+89,tiktok,Apps and tech,Screenshot story,8,6,0,2025-08,2026-10-20,1000000,45900,75,26170,850,86400,1.9,Screenshots; Audience callout,https://slidemill.co/examples/apps-and-tech
+90,tiktok,Career,Bold captions,9,8,0,2025-08,2026-11-30,509900,39500,420,32505,3779,2323,48.8,Authority hook; App plug; Confession,https://slidemill.co/examples/career
+91,tiktok,Faith,Text on plain,10,10,1,2025-08,2026-12-02,398700,55800,483,25648,7535,37700,45,Scripture; Series,https://slidemill.co/examples/faith
+92,tiktok,Food and nutrition,Infographic,11,8,0,2025-08,2026-11-30,876000,24900,54,26173,3845,20000,31.6,Recipe cards; Macros; Numbered,https://slidemill.co/examples/food-and-nutrition
+93,tiktok,Home and garden,Story in photos,10,12,0,2025-08,2026-12-02,5000000,767300,3507,468264,93100,12800,50.7,Storage; Food,https://slidemill.co/examples/home-and-garden
+94,tiktok,Investing,Screenshot story,8,12,0,2025-08,2026-12-01,2200000,166100,940,102581,22500,43700,30.1,Real numbers; Screenshots; One per slide,https://slidemill.co/examples/investing
+95,tiktok,Mental health,Bold captions,9,8,0,2025-08,2026-11-30,586600,10300,718,2721,2985,15400,12.7,Relatable signs; One per slide; Comment to get,https://slidemill.co/examples/mental-health
+96,tiktok,Music,Bold captions,6,6,0,2025-08,2026-12-02,385100,36300,187,11083,615,2755,16.1,Mistakes,https://slidemill.co/examples/music
+97,tiktok,Productivity,Story in photos,8,6,1,2025-08,2026-12-01,418200,28400,77,19873,1487,831,95.2,Rule; Minimal text; Steps,https://slidemill.co/examples/productivity
+98,tiktok,Sleep,Bold captions,5,7,1,2025-08,2026-12-02,10100000,1700000,36300,101490,764700,2770,38.3,Numbered; Humour,https://slidemill.co/examples/sleep
+99,tiktok,Study,Bold captions,5,9,0,2025-08,2026-11-30,759900,24300,214,10714,24300,733,29.1,Lessons; Audience callout; App plug,https://slidemill.co/examples/study
+100,tiktok,Travel,Story in photos,6,7,0,2025-08,2026-10-20,1600000,349800,358,78692,12200,5711,7.7,Photo story; Places,https://slidemill.co/examples/travel
+101,tiktok,Travel,Story in photos,6,11,0,2025-08,2026-11-30,470900,67900,177,32460,6151,1228,69.7,Places; Minimal text; Destinations,https://slidemill.co/examples/travel
+102,tiktok,AI tools,One item per slide,6,8,1,2025-09,2026-11-30,1400000,44900,314,43126,5828,39500,23.5,Numbered; Audience callout; One per slide,https://slidemill.co/examples/ai-tools
+103,tiktok,Business and marketing,Bold captions,8,6,0,2025-09,2026-11-30,2700000,54800,576,5439,3300,36400,24.1,Curiosity; Examples; One per slide,https://slidemill.co/examples/business-and-marketing
+104,tiktok,Career,One item per slide,7,11,1,2025-09,2026-11-30,305900,19900,75,30658,5706,12300,30.4,Numbered; App plug; Ranked list,https://slidemill.co/examples/career
+105,tiktok,Fashion,Photo grid,10,3,0,2025-09,2026-12-02,441900,26800,76,9006,638,13000,11.9,Compilation,https://slidemill.co/examples/fashion
+106,tiktok,Fitness,Story in photos,6,13,1,2025-09,2026-12-01,2100000,238800,2047,79064,5908,9465,42.3,Numbered; Lessons; Comment to get; Product in shot,https://slidemill.co/examples/fitness
+107,tiktok,Food and nutrition,One item per slide,7,10,0,2025-09,2026-10-20,23300000,1500000,4396,1116805,246500,1400000,24.9,Recipes; Recipe cards,https://slidemill.co/examples/food-and-nutrition
+108,tiktok,Investing,Story in photos,6,12,1,2025-09,2026-12-01,325900,22300,175,13690,1240,27800,70.6,Market news; One per slide; Save bait,https://slidemill.co/examples/investing
+109,tiktok,Music,Bold captions,7,5,0,2025-09,2026-12-02,4900000,538600,1237,212344,19600,4701,65.2,Steps; Humour,https://slidemill.co/examples/music
+110,tiktok,Outdoors,Bold captions,3,10,0,2025-09,2026-12-02,905300,88900,1075,2451,13700,4625,356.9,Humour,https://slidemill.co/examples/outdoors
+111,tiktok,Outdoors,Bold captions,8,8,1,2025-09,2026-12-02,355600,18800,184,7935,1592,11700,9.7,Lessons; Gear,https://slidemill.co/examples/outdoors
+112,tiktok,Self-improvement,Screenshot story,7,6,0,2025-09,2026-12-01,4400000,536400,644,461134,30800,55900,132.7,Video list; Screenshots; Question hook,https://slidemill.co/examples/self-improvement
+113,tiktok,Skincare and beauty,Photo grid,5,2,0,2025-09,2026-10-20,1400000,124500,432,39569,2847,7926,4.5,Routine; Photo grid,https://slidemill.co/examples/skincare-and-beauty
+114,tiktok,Sports,Classic text,4,7,1,2025-09,2026-12-02,368700,50000,112,12540,1520,5276,99.7,Numbered; Steps,https://slidemill.co/examples/sports
+115,tiktok,Sports,Bold captions,8,10,0,2025-09,2026-12-02,322300,42900,133,7060,844,1681,46.2,Mistakes,https://slidemill.co/examples/sports
+116,tiktok,Study,Bold captions,6,7,1,2025-09,2026-10-20,15000000,1300000,1731,717734,42700,321400,41,Methods; Best for,https://slidemill.co/examples/study
+117,tiktok,Career,Bold captions,5,9,0,2025-10,2026-11-30,388900,23000,89,36600,5892,7597,26.9,App plug; Numbered; Best for,https://slidemill.co/examples/career
+118,tiktok,Cars,Infographic,8,11,1,2025-10,2026-12-02,651600,27900,114,12838,3508,13200,13.6,Numbered; Tips,https://slidemill.co/examples/cars
+119,tiktok,Health,Story in photos,9,11,1,2025-10,2026-12-01,365000,46200,276,22895,1380,2001,152.5,Personal story; Numbered; Before and after,https://slidemill.co/examples/health
+120,tiktok,Language learning,Story in photos,7,8,0,2025-10,2026-12-01,46500000,5200000,27500,2165649,1000000,110300,110.9,Vocabulary; Humour; Same image every slide,https://slidemill.co/examples/language-learning
+121,tiktok,Productivity,Screenshot story,5,14,0,2025-10,2026-12-01,469000,61600,75,17899,916,368,85.7,App plug; Personal story; Screenshots,https://slidemill.co/examples/productivity
+122,tiktok,Sleep,Bold captions,6,7,1,2025-10,2026-12-02,1700000,211000,1185,20926,67700,1003,7.3,Countdown; Humour,https://slidemill.co/examples/sleep
+123,instagram,Travel,Story in photos,7,10,0,2025-10,2026-10-20,,32687,122,,,,,Tips; Link in bio,https://slidemill.co/examples/travel
+124,tiktok,Apps and tech,Screenshot story,6,7,1,2025-11,2026-11-30,2000000,112500,140,80235,4297,2646,47.4,Numbered; Screenshots; Apps,https://slidemill.co/examples/apps-and-tech
+125,tiktok,Books,Infographic,6,4,0,2025-11,2026-11-30,494800,39800,108,28468,1551,2042,68.7,Tutorial; Tips; Save bait,https://slidemill.co/examples/books
+126,tiktok,Cars,Bold captions,4,6,0,2025-11,2026-12-02,1300000,112100,727,14122,12200,362,14.7,Steps; Humour,https://slidemill.co/examples/cars
+127,tiktok,Fitness,Story in photos,3,8,0,2025-11,2026-12-01,993600,154100,261,27976,2495,99500,30.2,Do and don't; Short; Save bait,https://slidemill.co/examples/fitness
+128,tiktok,Fitness,Story in photos,6,8,0,2025-11,2026-12-01,753100,109400,118,17994,1147,9176,62.8,Tips; Beginner; Personal,https://slidemill.co/examples/fitness
+129,tiktok,Investing,Story in photos,8,7,0,2025-11,2026-12-01,1100000,169800,1508,117991,17600,91600,58.3,Glossary; Analogy; One per slide,https://slidemill.co/examples/investing
+130,tiktok,Language learning,Story in photos,7,7,1,2025-11,2026-12-01,3100000,194600,545,61135,5585,42300,29.9,Series; One per slide; Phrases,https://slidemill.co/examples/language-learning
+131,tiktok,Money,Screenshot story,6,12,1,2025-11,2026-11-30,2200000,101000,426,29690,3479,8292,100.2,Real numbers; App plug; Personal,https://slidemill.co/examples/money
+132,tiktok,Music,Bold captions,6,7,0,2025-11,2026-12-02,855500,77100,730,34743,2524,1121,54.3,Steps; Numbered,https://slidemill.co/examples/music
+133,tiktok,Relationships,Story in photos,8,9,0,2025-11,2026-10-20,5700000,165000,3883,24448,9512,34200,38.6,Zodiac; Repeatable,https://slidemill.co/examples/relationships
+134,instagram,Skincare and beauty,One item per slide,7,4,0,2025-11,2026-10-20,,7722,105,,,,,Routine; Products,https://slidemill.co/examples/skincare-and-beauty
+135,instagram,Travel,Story in photos,8,9,1,2025-11,2026-10-20,,22503,418,,,,,Numbered; Safety,https://slidemill.co/examples/travel
+136,tiktok,Apps and tech,One item per slide,6,4,0,2025-12,2026-10-20,1200000,106700,485,49164,2711,39400,16.1,One per slide; Identity hook,https://slidemill.co/examples/apps-and-tech
+137,tiktok,Language learning,Infographic,5,5,1,2025-12,2026-12-01,5600000,506400,2029,221473,24800,215300,189.3,Reference sheet; Series; Save bait,https://slidemill.co/examples/language-learning
+138,tiktok,Mental health,Story in photos,7,8,0,2025-12,2026-11-30,425100,22400,119,9341,6123,46700,7.5,Quotes; Aesthetic; Minimal text,https://slidemill.co/examples/mental-health
+139,tiktok,Photography and design,Bold captions,9,12,0,2025-12,2026-12-02,470000,52900,350,32661,1172,72700,54.2,Lessons; Wedding photographer,https://slidemill.co/examples/photography-and-design
+140,tiktok,Productivity,Story in photos,7,11,1,2025-12,2026-12-01,459800,27400,465,5270,733,21700,26.9,Habits; Personal; Question ending,https://slidemill.co/examples/productivity
+141,tiktok,Relationships,Story in photos,8,6,0,2025-12,2026-10-20,7400000,215600,2183,36079,18700,34200,50.4,Zodiac; Repeatable,https://slidemill.co/examples/relationships
+142,tiktok,Relationships,Text on plain,7,15,1,2025-12,2026-11-30,970700,78600,494,54137,4051,1749,103,Numbered; Authority hook; Lessons,https://slidemill.co/examples/relationships
+143,tiktok,Sports,Bold captions,6,4,0,2025-12,2026-12-02,376100,46500,71,11504,908,8641,28.2,Routine; Timed plan,https://slidemill.co/examples/sports
+144,instagram,Business and marketing,Infographic,8,5,1,2026-01,2026-10-20,,4652,188,,,,,Mind map; Illustrated,https://slidemill.co/examples/business-and-marketing
+145,tiktok,Language learning,Story in photos,9,5,0,2026-01,2026-12-01,2100000,234600,1736,23983,74800,6274,22.8,Meme; App plug; Humour,https://slidemill.co/examples/language-learning
+146,tiktok,Mental health,Story in photos,7,15,1,2026-01,2026-11-30,565500,43200,166,7845,1146,682,114.2,Numbered; Relatable signs; Product at end,https://slidemill.co/examples/mental-health
+147,tiktok,Mental health,Infographic,6,6,1,2026-01,2026-11-30,355500,23400,51,4973,866,61700,10.5,Numbered; Illustrated; Relatable signs,https://slidemill.co/examples/mental-health
+148,instagram,Money,Text on plain,8,8,1,2026-01,2026-10-20,,11158,51,,,,,Rules; Save bait,https://slidemill.co/examples/money
+149,instagram,Money,Screenshot story,7,12,1,2026-01,2026-10-20,,7084,199,,,,,Numbered; Comment to get,https://slidemill.co/examples/money
+150,tiktok,Productivity,Text on plain,6,9,0,2026-01,2026-12-01,1600000,82200,531,77807,11200,7753,208.1,Comparison; Personas; Brand account,https://slidemill.co/examples/productivity
+151,tiktok,Productivity,Screenshot story,6,9,0,2026-01,2026-12-01,879500,84400,56,69292,6865,63100,57.1,Video list; Screenshots; Save bait,https://slidemill.co/examples/productivity
+152,tiktok,Relationships,Story in photos,8,5,0,2026-01,2026-10-20,8700000,327200,4474,47842,23200,34200,76.5,Zodiac; Tag a friend,https://slidemill.co/examples/relationships
+153,tiktok,Sleep,Infographic,3,3,0,2026-01,2026-12-02,77700000,2800000,8754,637409,285800,69000,355.7,Posture; Right vs wrong,https://slidemill.co/examples/sleep
+154,tiktok,Travel,Story in photos,6,5,0,2026-01,2026-10-20,1600000,249700,495,54984,35000,1434,27.6,Photo story; Minimal text,https://slidemill.co/examples/travel
+155,tiktok,Travel,Story in photos,8,7,1,2026-01,2026-10-20,1500000,146600,318,97363,26800,6069,18,Destinations; Magazine style,https://slidemill.co/examples/travel
+156,tiktok,Travel,One item per slide,8,6,1,2026-01,2026-11-30,1400000,49000,305,63410,18300,49500,38.8,Destinations; Real numbers; Save bait,https://slidemill.co/examples/travel
+157,tiktok,Business and marketing,Photo grid,5,7,0,2026-02,2026-11-30,1200000,103400,238,51150,10900,5864,54.6,Niche ideas; Examples; Photo grid,https://slidemill.co/examples/business-and-marketing
+158,tiktok,Faith,Text on plain,6,4,0,2026-02,2026-12-02,546600,70400,250,20084,6785,1242,151.9,Scripture; Calm,https://slidemill.co/examples/faith
+159,tiktok,Fitness,Story in photos,6,11,1,2026-02,2026-12-01,1100000,144100,159,48939,3737,48800,25.9,Numbered; Lessons; App plug,https://slidemill.co/examples/fitness
+160,tiktok,Food and nutrition,Story in photos,10,4,1,2026-02,2026-11-30,5600000,191300,479,139036,32300,68500,82.3,Recipes; Macros; Link in bio,https://slidemill.co/examples/food-and-nutrition
+161,tiktok,Health,Photo grid,6,6,0,2026-02,2026-12-01,355400,48000,59,19099,1090,2346,5.9,One per slide; Labelled photos; Minimal text,https://slidemill.co/examples/health
+162,tiktok,Mental health,Text on plain,3,15,0,2026-02,2026-11-30,499600,32300,1831,6143,6469,24900,262.5,Curiosity; Short; Relatable,https://slidemill.co/examples/mental-health
+163,instagram,Money,Text on plain,7,8,1,2026-02,2026-10-20,,6527,216,,,,,Rules; Examples,https://slidemill.co/examples/money
+164,instagram,Relationships,Text on plain,8,8,0,2026-02,2026-10-20,,22804,170,,,,,Numbered; Debate,https://slidemill.co/examples/relationships
+165,tiktok,Skincare and beauty,Story in photos,6,8,0,2026-02,2026-10-20,5500000,642900,795,197390,10600,23800,88.9,Tips; Product in shot,https://slidemill.co/examples/skincare-and-beauty
+166,tiktok,Study,Bold captions,7,13,1,2026-02,2026-10-20,2800000,293400,663,164737,14100,606800,9.6,Proof first; Follow ask,https://slidemill.co/examples/study
+167,tiktok,AI tools,Story in photos,6,9,1,2026-03,2026-11-30,922300,60700,280,60321,5364,8175,65.5,Numbered; Founder; Lifestyle,https://slidemill.co/examples/ai-tools
+168,tiktok,AI tools,Screenshot story,6,8,1,2026-03,2026-11-30,775200,36000,280,27462,3040,18700,28.9,App plug; Story; Link in bio,https://slidemill.co/examples/ai-tools
+169,tiktok,Cars,Infographic,6,8,1,2026-03,2026-12-02,3000000,181300,396,92151,12000,58800,16.3,Checklist; Numbered,https://slidemill.co/examples/cars
+170,tiktok,Fashion,Photo grid,6,5,1,2026-03,2026-12-02,319100,19100,43,13353,846,14400,24,Series; Product codes,https://slidemill.co/examples/fashion
+171,tiktok,Gaming,Infographic,6,10,1,2026-03,2026-12-02,2800000,216600,632,125827,78900,4149,66.3,Series; List,https://slidemill.co/examples/gaming
+172,tiktok,Gaming,Story in photos,5,5,0,2026-03,2026-12-02,781100,21600,667,10652,1933,2353,26.9,Setup; Prices,https://slidemill.co/examples/gaming
+173,tiktok,Home and garden,Story in photos,8,10,0,2026-03,2026-12-02,3400000,204800,773,183327,38000,12000,182.9,Organisation; Products,https://slidemill.co/examples/home-and-garden
+174,tiktok,Home and garden,Infographic,11,5,0,2026-03,2026-12-02,774500,49600,170,46607,6607,13900,286.8,Guide; Gardening,https://slidemill.co/examples/home-and-garden
+175,tiktok,Mental health,Text on plain,6,11,0,2026-03,2026-11-30,505800,31400,161,18840,7590,12700,34.9,Numbered; Authority hook; App plug,https://slidemill.co/examples/mental-health
+176,tiktok,Parenting,Bold captions,7,18,0,2026-03,2026-12-02,383600,23000,184,19513,2637,5276,81.2,Activities; Product mention,https://slidemill.co/examples/parenting
+177,tiktok,Relationships,Story in photos,6,9,0,2026-03,2026-10-20,8000000,1100000,1375,219012,161400,17000,71,Numbered; App plug,https://slidemill.co/examples/relationships
+178,tiktok,Relationships,Story in photos,6,11,1,2026-03,2026-10-20,4000000,404400,581,130302,78900,2324,111.9,Authority hook; App plug,https://slidemill.co/examples/relationships
+179,tiktok,Self-improvement,Infographic,9,11,1,2026-03,2026-11-30,2300000,161300,584,64744,5100,13200,67,Numbered; Product at end; Do and don't,https://slidemill.co/examples/self-improvement
+180,tiktok,Study,Bold captions,7,14,0,2026-03,2026-10-20,5700000,686300,833,301577,54700,12500,77.1,Numbered; App plug,https://slidemill.co/examples/study
+181,tiktok,Apps and tech,One item per slide,6,4,0,2026-04,2026-10-20,970500,70000,330,35556,1910,1310,7.7,One per slide; Repeatable,https://slidemill.co/examples/apps-and-tech
+182,tiktok,Business and marketing,Photo grid,3,15,0,2026-04,2026-11-30,313300,24800,229,13928,2181,6302,31.6,POV; Niche ideas; Save bait,https://slidemill.co/examples/business-and-marketing
+183,tiktok,Cars,Bold captions,9,7,0,2026-04,2026-12-02,861800,53000,237,28687,2990,1575,26.4,Checklist,https://slidemill.co/examples/cars
+184,tiktok,Investing,Story in photos,6,8,1,2026-04,2026-12-01,1400000,105400,3633,72934,16000,6107,169.7,Allocation; Numbered; Real numbers,https://slidemill.co/examples/investing
+185,tiktok,Money,Screenshot story,7,7,1,2026-04,2026-11-30,693900,70400,144,53629,7115,17800,11.7,Numbered; Screenshots; Follow ask,https://slidemill.co/examples/money
+186,tiktok,Money,Story in photos,7,10,1,2026-04,2026-11-30,428500,10200,342,2801,420,26300,13,Budget breakdown; Real numbers; Lifestyle,https://slidemill.co/examples/money
+187,tiktok,Outdoors,Photo grid,6,7,0,2026-04,2026-12-02,530500,40700,131,22048,2440,43900,26.7,Brand account; Packing list,https://slidemill.co/examples/outdoors
+188,tiktok,Productivity,Story in photos,9,6,0,2026-04,2026-12-01,1900000,95900,286,19809,1109,8318,18.2,Habits; Minimal text; Aesthetic,https://slidemill.co/examples/productivity
+189,tiktok,Relationships,Text on plain,6,11,1,2026-04,2026-11-30,1900000,175500,111,73257,63300,2848,40.7,Numbered; Authority hook; App plug,https://slidemill.co/examples/relationships
+190,instagram,Study,Infographic,8,9,0,2026-04,2026-10-20,,27432,130,,,,,Methods; Illustrated,https://slidemill.co/examples/study
+191,tiktok,AI tools,Infographic,5,5,0,2026-05,2026-11-30,1200000,24800,262,23510,3055,32600,20.4,Tutorial; Numbered; Save bait,https://slidemill.co/examples/ai-tools
+192,tiktok,Apps and tech,Photo grid,7,4,0,2026-05,2026-10-20,1600000,58900,316,43463,3297,27800,8.3,Category list,https://slidemill.co/examples/apps-and-tech
+193,tiktok,Fitness,Story in photos,7,6,1,2026-05,2026-12-01,3100000,150800,554,32883,2285,18500,45.2,Ranked list; App plug; Numbered,https://slidemill.co/examples/fitness
+194,tiktok,Fitness,Infographic,6,6,0,2026-05,2026-12-01,963300,130700,102,88497,6411,1726,74,Cheat sheet; App plug; Save bait,https://slidemill.co/examples/fitness
+195,tiktok,Fitness,Story in photos,7,11,0,2026-05,2026-12-01,793500,42500,199,50961,3344,4360,90.4,Routine; Beginner; Save bait,https://slidemill.co/examples/fitness
+196,tiktok,Health,Story in photos,9,15,1,2026-05,2026-12-01,994400,213800,291,79519,6221,41600,7.6,Habits; Sources; Numbered,https://slidemill.co/examples/health
+197,tiktok,Investing,Screenshot story,6,8,1,2026-05,2026-12-01,538900,18600,535,19200,1599,19700,7.3,Steps; Screenshots; App plug,https://slidemill.co/examples/investing
+198,tiktok,Music,Infographic,6,6,1,2026-05,2026-12-02,747100,33900,91,20255,1279,3959,47,Numbered; Singing,https://slidemill.co/examples/music
+199,tiktok,Pets,Bold captions,7,7,1,2026-05,2026-12-02,565800,40400,160,13733,4964,3056,100,Numbered; Tips; Product mention,https://slidemill.co/examples/pets
+200,tiktok,Photography and design,Photo grid,9,4,0,2026-05,2026-12-02,433000,92100,461,31514,3332,15800,53.3,Techniques,https://slidemill.co/examples/photography-and-design
+201,tiktok,Relationships,Story in photos,5,14,0,2026-05,2026-10-20,7800000,925200,2449,270400,189700,9875,63.7,Story; App plug,https://slidemill.co/examples/relationships
+202,tiktok,Self-improvement,Bold captions,6,8,0,2026-05,2026-10-20,781200,126600,267,47348,7519,31300,8.3,Mantras; Minimal text,https://slidemill.co/examples/self-improvement
+203,tiktok,Books,Story in photos,3,12,1,2026-06,2026-10-20,3800000,255400,548,58737,37000,149300,28.9,Short; Curiosity,https://slidemill.co/examples/books
+204,tiktok,Books,Photo grid,5,6,0,2026-06,2026-11-30,3700000,542200,945,320358,17200,7579,31.7,Products; Aesthetic; Minimal text,https://slidemill.co/examples/books
+205,tiktok,Career,Bold captions,6,9,0,2026-06,2026-10-20,2900000,243500,306,224060,21900,7974,86.4,Do and don't; Scripts,https://slidemill.co/examples/career
+206,tiktok,Fitness,Infographic,6,19,1,2026-06,2026-12-01,5100000,277900,329,326376,30600,472900,12.6,Routine; Brand account; App plug; Save bait,https://slidemill.co/examples/fitness
+207,tiktok,Language learning,Story in photos,7,7,0,2026-06,2026-12-01,698000,57900,95,37584,3724,20400,22.1,Phrases; App plug; Link in bio; Numbered,https://slidemill.co/examples/language-learning
+208,tiktok,Parenting,One item per slide,11,6,0,2026-06,2026-12-02,1800000,125700,678,90702,23100,1678,142.1,List; Screen time,https://slidemill.co/examples/parenting
+209,tiktok,Self-improvement,Screenshot story,7,8,0,2026-06,2026-10-20,4300000,798100,381,249541,20800,21400,134.1,Habits; App plug,https://slidemill.co/examples/self-improvement
+210,instagram,Self-improvement,Screenshot story,7,9,1,2026-06,2026-10-20,,12033,16,,,,,30-day plan; Notes app,https://slidemill.co/examples/self-improvement
+211,tiktok,Skincare and beauty,Photo grid,3,4,0,2026-06,2026-10-20,1200000,129300,192,36561,1438,88900,11.9,Routine; Labelled photos,https://slidemill.co/examples/skincare-and-beauty
+212,tiktok,Study,Bold captions,6,7,0,2026-06,2026-10-20,4100000,442400,1632,196264,26000,19400,57,Hacks; App plug,https://slidemill.co/examples/study
+213,instagram,Travel,Photo grid,8,8,1,2026-06,2026-10-20,,107512,311,,,,,Itinerary; Save bait,https://slidemill.co/examples/travel
+214,tiktok,AI tools,Infographic,7,8,0,2026-07,2026-11-30,1800000,89500,546,86170,7650,61500,28.9,Category list; Illustrated; Debate,https://slidemill.co/examples/ai-tools
+215,tiktok,AI tools,Infographic,8,9,1,2026-07,2026-10-20,594200,34000,172,35491,3526,32600,26.6,Ranked list; Save bait,https://slidemill.co/examples/ai-tools
+216,tiktok,Apps and tech,Infographic,6,7,1,2026-07,2026-11-30,1900000,64800,245,50679,7253,13200,23.6,Numbered; Tips; Save bait,https://slidemill.co/examples/apps-and-tech
+217,tiktok,Business and marketing,Bold captions,6,17,1,2026-07,2026-11-30,2800000,59100,5423,7509,3021,25300,44.6,Numbered; App plug; Personal story,https://slidemill.co/examples/business-and-marketing
+218,tiktok,Gaming,Bold captions,7,9,1,2026-07,2026-12-02,872000,106400,802,38636,12000,11700,16.7,Numbered; Tips,https://slidemill.co/examples/gaming
+219,tiktok,Language learning,Infographic,6,9,1,2026-07,2026-12-01,2600000,135900,457,91508,12400,72400,82,Phrases; Link in bio; Save bait,https://slidemill.co/examples/language-learning
+220,tiktok,Outdoors,One item per slide,10,10,0,2026-07,2026-12-02,1200000,95700,319,58723,4338,25100,37.7,Gear; Prices,https://slidemill.co/examples/outdoors
+221,tiktok,Parenting,Classic text,9,7,0,2026-07,2026-12-02,4100000,396300,2100,26254,23300,1900000,71.9,Story; Dads,https://slidemill.co/examples/parenting
+222,tiktok,Photography and design,Screenshot story,8,6,0,2026-07,2026-12-02,1100000,92800,402,35471,3279,76500,18.9,Editing; Before and after,https://slidemill.co/examples/photography-and-design
+223,tiktok,Productivity,Infographic,6,6,0,2026-07,2026-12-01,456800,29400,57,27364,2183,2742,22.3,Apps; Designed; Follow ask,https://slidemill.co/examples/productivity
+224,instagram,Relationships,Story in photos,7,8,1,2026-07,2026-10-20,,81481,116,,,,,Numbered; Lessons,https://slidemill.co/examples/relationships
+225,instagram,Self-improvement,Infographic,8,8,1,2026-07,2026-10-20,,11211,3367,,,,,Habits; Illustrated,https://slidemill.co/examples/self-improvement
+226,tiktok,Books,Bold captions,7,7,0,2026-08,2026-11-30,602400,93600,717,5819,1905,903,77.1,Minimal text; Debate; One per slide,https://slidemill.co/examples/books
+227,tiktok,Business and marketing,Story in photos,8,9,0,2026-08,2026-10-20,1400000,114100,210,45093,9393,5662,32.3,Niche ideas; Examples,https://slidemill.co/examples/business-and-marketing
+228,instagram,Business and marketing,Infographic,6,9,0,2026-08,2026-10-20,,18684,7256,,,,,Argument; Comment to get,https://slidemill.co/examples/business-and-marketing
+229,tiktok,Career,Screenshot story,6,13,0,2026-08,2026-10-20,826000,76500,467,17488,6093,2200,9.9,Interview; Confession,https://slidemill.co/examples/career
+230,tiktok,Cars,Story in photos,7,3,0,2026-08,2026-12-02,982900,32700,247,12880,4929,409,65.6,Before and after; Hack,https://slidemill.co/examples/cars
+231,instagram,Food and nutrition,One item per slide,8,11,0,2026-08,2026-10-20,,41423,89,,,,,Recipes; Recipe cards,https://slidemill.co/examples/food-and-nutrition
+232,tiktok,Gaming,Story in photos,7,6,0,2026-08,2026-12-02,5400000,484100,851,251187,25400,3589,67.7,Ratings; List,https://slidemill.co/examples/gaming
+233,tiktok,Home and garden,Bold captions,12,8,1,2026-08,2026-12-02,687500,46800,386,35687,8049,13500,58.1,Numbered; App plug,https://slidemill.co/examples/home-and-garden
+234,tiktok,Language learning,Infographic,3,6,0,2026-08,2026-12-01,542700,36800,231,8791,1300,6539,184.4,Quiz; Brand account; Short; App plug,https://slidemill.co/examples/language-learning
+235,instagram,Self-improvement,Infographic,8,7,1,2026-08,2026-10-20,,12749,72,,,,,Skills; Follow ask,https://slidemill.co/examples/self-improvement
+236,instagram,Skincare and beauty,One item per slide,8,4,1,2026-08,2026-10-20,,28865,766,,,,,Products; One per slide,https://slidemill.co/examples/skincare-and-beauty
+237,tiktok,Study,Infographic,5,6,1,2026-08,2026-11-30,3900000,234300,1458,137252,9477,10800,191.7,Numbered; Methods; Best for; Follow ask,https://slidemill.co/examples/study
+238,tiktok,Apps and tech,Screenshot story,6,6,0,2026-09,2026-11-30,659800,23400,106,18875,1349,1394,39.1,Apps; Screenshots; Best for,https://slidemill.co/examples/apps-and-tech
+239,tiktok,Fashion,Photo grid,8,2,0,2026-09,2026-12-02,664800,57500,173,34901,3037,25000,34.9,Capsule wardrobe; Basics,https://slidemill.co/examples/fashion
+240,tiktok,Fitness,Text on plain,4,4,0,2026-09,2026-12-01,1600000,212600,447,123649,5866,31600,38.2,Routine; Credentials; Save bait,https://slidemill.co/examples/fitness
+241,tiktok,Gaming,Story in photos,5,6,0,2026-09,2026-12-02,3100000,160500,552,80122,7741,4283,28.6,List,https://slidemill.co/examples/gaming
+242,tiktok,Health,Story in photos,7,7,0,2026-09,2026-12-01,525600,95500,255,35855,3883,13500,100,Minimal text; Food photos; Aesthetic,https://slidemill.co/examples/health
+243,tiktok,Investing,Bold captions,9,6,1,2026-09,2026-12-01,1600000,125000,211,66095,6691,17900,61.4,Glossary; One per slide; Follow ask,https://slidemill.co/examples/investing
+244,tiktok,Money,Story in photos,11,13,0,2026-09,2026-11-30,494100,37000,414,6916,1567,64800,12.9,Habits; Lifestyle; Personal rules,https://slidemill.co/examples/money
+245,tiktok,Self-improvement,Photo grid,6,6,1,2026-09,2026-10-20,2100000,304400,275,40338,4865,68100,72.6,Relatable; Follow ask,https://slidemill.co/examples/self-improvement
+246,tiktok,AI tools,Infographic,10,6,0,2026-10,2026-11-30,447400,19900,397,24241,3199,11000,42,Numbered; Save bait; Best for,https://slidemill.co/examples/ai-tools
+247,instagram,Apps and tech,Screenshot story,7,6,1,2026-10,2026-10-20,,8435,1728,,,,,Apps; Comment to get,https://slidemill.co/examples/apps-and-tech
+248,tiktok,Books,Text on plain,9,5,0,2026-10,2026-10-20,1300000,155200,296,53209,6519,8969,103.2,Quotes; Minimal,https://slidemill.co/examples/books
+249,tiktok,Home and garden,Story in photos,6,13,0,2026-10,2026-12-02,1500000,176900,1275,33177,4881,17200,101.2,Organisation; Series,https://slidemill.co/examples/home-and-garden
+250,tiktok,Self-improvement,Story in photos,4,10,1,2026-10,2026-12-01,4600000,322600,1548,32762,5646,6680,952.1,Product at end; Brand account; Short; Real numbers,https://slidemill.co/examples/self-improvement
+251,tiktok,Sleep,Bold captions,6,6,1,2026-10,2026-12-02,772400,156300,1579,40044,13500,6736,103.1,Numbered; Humour,https://slidemill.co/examples/sleep
+252,tiktok,Gaming,Infographic,4,7,1,2026-11,2026-12-02,818900,38000,620,12227,1560,37400,8.2,Comparison; Pros and cons,https://slidemill.co/examples/gaming
+253,tiktok,Sports,Bold captions,8,4,0,2026-11,2026-12-02,953400,86800,140,32141,2595,44500,65.6,Routine; Nutrition,https://slidemill.co/examples/sports
